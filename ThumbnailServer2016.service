@@ -1,0 +1,12 @@
+[Unit]
+Description=ThumbnailServer2016
+
+[Service]
+ExecStart=/usr/bin/dotnet /var/www/eracast/storage/app/aspx/ThumbnailServer2016/ThumbnailServer2016/publish/ThumbnailServer2016.dll --urls "http://localhost:5001"
+Restart=always
+User=www-data
+Group=www-data
+Environment=DOTNET_ENVIRONMENT=Production
+
+[Install]
+WantedBy=multi-user.target

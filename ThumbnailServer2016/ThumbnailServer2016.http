@@ -1,0 +1,6 @@
+@ThumbnailServer2016_HostAddress = http://localhost:5100
+
+GET {{ThumbnailServer2016_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
